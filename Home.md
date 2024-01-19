@@ -3,4 +3,4 @@
 
 <br> Machine learning is a cool topic that I know nothing about :)
 
-[Johann's Wiki Page](https://github.com/Johanna206/Assignment3TeamWiki/wiki)
+[Johann's Wiki Page](./https://github.com/Johanna206/Assignment3TeamWiki/wiki)
