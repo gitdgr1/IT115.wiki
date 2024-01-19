@@ -1,1 +1,0 @@
-## Learn all about Git and GitHub
